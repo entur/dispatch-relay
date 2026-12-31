@@ -1,5 +1,9 @@
 # dispatch-relay
 
+> **Retired on 2026-12-31.** Use the
+> [OSS Dispatcher](https://github.com/entur/gha-workflow-dispatch) from Team Plattform instead. The relay no longer
+> runs. This repo is kept for its design and threat model.
+
 Lets a public repo trigger a deploy workflow in a private repo without a secret. The source workflow sends its
 GitHub OIDC token; the relay verifies it, checks the target's `.github/dispatch-sources.yml`, and dispatches the
 target workflow as a GitHub App, with `sha` and `source_run_url` taken from the token. The design and threat model
